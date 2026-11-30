@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Generator</title>
+
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+  <main class="container">
+
+    <header class="header">
+      <h1>Password Generator</h1>
+      <p>Create a secure password for your accounts.</p>
+    </header>
+
+    <section class="password-section">
+
+      <label for="password">Generated Password</label>
+
+      <div class="password-box">
+        <input
+          type="text"
+          id="password"
+          placeholder="Your password will appear here"
+          readonly
+        >
+
+        <button id="copyBtn" type="button">
+          Copy
+        </button>
+      </div>
+
+    </section>
+
+    <section class="length-section">
+
+      <div class="length-header">
+        <label for="length">Password Length</label>
+        <span id="lengthValue">16</span>
+      </div>
+
+      <input
+        type="range"
+        id="length"
+        min="4"
+        max="32"
+        value="16"
+      >
+
+    </section>
+
+    <section class="options-section">
+
+      <h2>Character options</h2>
+
+      <label class="option">
+        <input type="checkbox" id="uppercase" checked>
+        <span>Uppercase letters</span>
+        <small>A-Z</small>
+      </label>
+
+      <label class="option">
+        <input type="checkbox" id="lowercase" checked>
+        <span>Lowercase letters</span>
+        <small>a-z</small>
+      </label>
+
+      <label class="option">
+        <input type="checkbox" id="numbers" checked>
+        <span>Numbers</span>
+        <small>0-9</small>
+      </label>
+
+      <label class="option">
+        <input type="checkbox" id="symbols" checked>
+        <span>Symbols</span>
+        <small>!@#$</small>
+      </label>
+
+    </section>
+
+    <button id="generateBtn" class="generate-btn" type="button">
+      Generate Password
+    </button>
+
+    <p id="message" class="message"></p>
+
+  </main>
+
+  <script src="index.js"></script>
+
+</body>
+</html>
